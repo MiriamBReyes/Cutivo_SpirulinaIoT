@@ -6,8 +6,8 @@
 #include <ESPmDNS.h>
 
 // ===== WIFI =====
-const char* ssid = "MEDIACOM-17073";
-const char* password = "NFR384Na54";
+const char* ssid = "TU_WIFI";
+const char* password = "TU_PASSWORD";
 
 // ===== GOOGLE SHEETS =====
 String url = "https://script.google.com/macros/s/AKfycbwRINxjyA_bSeVmouHvaM4__NPuWIFwJi2IiFmYMBI7DUFIShZkVCizvaSK-2l3LnSkZw/exec";
